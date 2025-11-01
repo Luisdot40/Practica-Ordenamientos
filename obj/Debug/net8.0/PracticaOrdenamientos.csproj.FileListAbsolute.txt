@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\PracticaOrdenamientos\bin\Debug\net8.0\PracticaOrdenamientos.exe
+C:\Users\Wander\source\repos\PracticaOrdenamientos\bin\Debug\net8.0\PracticaOrdenamientos.deps.json
+C:\Users\Wander\source\repos\PracticaOrdenamientos\bin\Debug\net8.0\PracticaOrdenamientos.runtimeconfig.json
+C:\Users\Wander\source\repos\PracticaOrdenamientos\bin\Debug\net8.0\PracticaOrdenamientos.dll
+C:\Users\Wander\source\repos\PracticaOrdenamientos\bin\Debug\net8.0\PracticaOrdenamientos.pdb
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.AssemblyInfo.cs
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.dll
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\refint\PracticaOrdenamientos.dll
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.pdb
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\PracticaOrdenamientos.genruntimeconfig.cache
+C:\Users\Wander\source\repos\PracticaOrdenamientos\obj\Debug\net8.0\ref\PracticaOrdenamientos.dll
